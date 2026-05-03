@@ -1,0 +1,9 @@
+Server:		192.168.0.1
+Address:	192.168.0.1#53
+
+Non-authoritative answer:
+Name:	nmap.org
+Address: 50.116.1.184
+Name:	nmap.org
+Address: 2600:3c01:e000:3e6::6d4e:7061
+
